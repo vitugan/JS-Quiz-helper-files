@@ -10,158 +10,57 @@
 
 ## Зміст
 
-1 - [Підказка](Hints/Hint1.md) - [Розбір коду](CodeWalkthrough/Question1.md)
-2 - [Підказка](Hints/Hint2.md) - [Розбір коду](CodeWalkthrough/Question2.md)
-3 - [Підказка](Hints/Hint3.md) - [Розбір коду](CodeWalkthrough/Question3.md)
-4 - [Підказка](Hints/Hint4.md) - [Розбір коду](CodeWalkthrough/Question4.md)
-5 - [Підказка](Hints/Hint5.md) - [Розбір коду](CodeWalkthrough/Question5.md)
-6 - [Підказка](Hints/Hint6.md) - [Розбір коду](CodeWalkthrough/Question6.md)
-7 - [Підказка](Hints/Hint7.md) - [Розбір коду](CodeWalkthrough/Question7.md)
-8 - [Підказка](Hints/Hint8.md) - [Розбір коду](CodeWalkthrough/Question8.md)
-9 - [Підказка](Hints/Hint9.md) - [Розбір коду](CodeWalkthrough/Question9.md)
-10 - [Підказка](Hints/Hint10.md) - [Розбір коду](CodeWalkthrough/Question10.md)
-11 - [Підказка](Hints/Hint11.md) - [Розбір коду](CodeWalkthrough/Question11.md)
-12 - [Підказка](Hints/Hint12.md) - [Розбір коду](CodeWalkthrough/Question12.md)
-13 - [Підказка](Hints/Hint13.md) - [Розбір коду](CodeWalkthrough/Question13.md)
-14 - [Підказка](Hints/Hint14.md) - [Розбір коду](CodeWalkthrough/Question14.md)
-15 - [Підказка](Hints/Hint15.md) - [Розбір коду](CodeWalkthrough/Question15.md)
-16 - [Підказка](Hints/Hint16.md) - [Розбір коду](CodeWalkthrough/Question16.md)
-17 - [Підказка](Hints/Hint17.md) - [Розбір коду](CodeWalkthrough/Question17.md)
-18 - [Підказка](Hints/Hint18.md) - [Розбір коду](CodeWalkthrough/Question18.md)
-19 - [Підказка](Hints/Hint19.md) - [Розбір коду](CodeWalkthrough/Question19.md)
-20 - [Підказка](Hints/Hint20.md) - [Розбір коду](CodeWalkthrough/Question20.md)
-21 - [Підказка](Hints/Hint21.md) - [Розбір коду](CodeWalkthrough/Question21.md)
-22 - [Підказка](Hints/Hint22.md) - [Розбір коду](CodeWalkthrough/Question22.md)
-23 - [Підказка](Hints/Hint23.md) - [Розбір коду](CodeWalkthrough/Question23.md)
-24 - [Підказка](Hints/Hint24.md) - [Розбір коду](CodeWalkthrough/Question24.md)
-25 - [Підказка](Hints/Hint25.md) - [Розбір коду](CodeWalkthrough/Question25.md)
-26 - [Підказка](Hints/Hint26.md) - [Розбір коду](CodeWalkthrough/Question26.md)
-27 - [Підказка](Hints/Hint27.md) - [Розбір коду](CodeWalkthrough/Question27.md)
-28 - [Підказка](Hints/Hint28.md) - [Розбір коду](CodeWalkthrough/Question28.md)
-29 - [Підказка](Hints/Hint29.md) - [Розбір коду](CodeWalkthrough/Question29.md)
-30 - [Підказка](Hints/Hint30.md) - [Розбір коду](CodeWalkthrough/Question30.md)
-31 - [Підказка](Hints/Hint31.md) - [Розбір коду](CodeWalkthrough/Question31.md)
-32 - [Підказка](Hints/Hint32.md) - [Розбір коду](CodeWalkthrough/Question32.md)
-33 - [Підказка](Hints/Hint33.md) - [Розбір коду](CodeWalkthrough/Question33.md)
-34 - [Підказка](Hints/Hint34.md) - [Розбір коду](CodeWalkthrough/Question34.md)
-35 - [Підказка](Hints/Hint35.md) - [Розбір коду](CodeWalkthrough/Question35.md)
-36 - [Підказка](Hints/Hint36.md) - [Розбір коду](CodeWalkthrough/Question36.md)
-37 - [Підказка](Hints/Hint37.md) - [Розбір коду](CodeWalkthrough/Question37.md)
-38 - [Підказка](Hints/Hint38.md) - [Розбір коду](CodeWalkthrough/Question38.md)
-39 - [Підказка](Hints/Hint39.md) - [Розбір коду](CodeWalkthrough/Question39.md)
-40 - [Підказка](Hints/Hint40.md) - [Розбір коду](CodeWalkthrough/Question40.md)
-41 - [Підказка](Hints/Hint41.md) - [Розбір коду](CodeWalkthrough/Question41.md)
-42 - [Підказка](Hints/Hint42.md) - [Розбір коду](CodeWalkthrough/Question42.md)
-43 - [Підказка](Hints/Hint43.md) - [Розбір коду](CodeWalkthrough/Question43.md)
-44 - [Підказка](Hints/Hint44.md) - [Розбір коду](CodeWalkthrough/Question44.md)
-45 - [Підказка](Hints/Hint45.md) - [Розбір коду](CodeWalkthrough/Question45.md)
-46 - [Підказка](Hints/Hint46.md) - [Розбір коду](CodeWalkthrough/Question46.md)
-47 - [Підказка](Hints/Hint47.md) - [Розбір коду](CodeWalkthrough/Question47.md)
-48 - [Підказка](Hints/Hint48.md) - [Розбір коду](CodeWalkthrough/Question48.md)
-49 - [Підказка](Hints/Hint49.md) - [Розбір коду](CodeWalkthrough/Question49.md)
-50 - [Підказка](Hints/Hint50.md) - [Розбір коду](CodeWalkthrough/Question50.md)
-51 - [Підказка](Hints/Hint51.md) - [Розбір коду](CodeWalkthrough/Question51.md)
-52 - [Підказка](Hints/Hint52.md) - [Розбір коду](CodeWalkthrough/Question52.md)
-53 - [Підказка](Hints/Hint53.md) - [Розбір коду](CodeWalkthrough/Question53.md)
-54 - [Підказка](Hints/Hint54.md) - [Розбір коду](CodeWalkthrough/Question54.md)
-55 - [Підказка](Hints/Hint55.md) - [Розбір коду](CodeWalkthrough/Question55.md)
-56 - [Підказка](Hints/Hint56.md) - [Розбір коду](CodeWalkthrough/Question56.md)
-57 - [Підказка](Hints/Hint57.md) - [Розбір коду](CodeWalkthrough/Question57.md)
-58 - [Підказка](Hints/Hint58.md) - [Розбір коду](CodeWalkthrough/Question58.md)
-59 - [Підказка](Hints/Hint59.md) - [Розбір коду](CodeWalkthrough/Question59.md)
-60 - [Підказка](Hints/Hint60.md) - [Розбір коду](CodeWalkthrough/Question60.md)
-61 - [Підказка](Hints/Hint61.md) - [Розбір коду](CodeWalkthrough/Question61.md)
-62 - [Підказка](Hints/Hint62.md) - [Розбір коду](CodeWalkthrough/Question62.md)
-63 - [Підказка](Hints/Hint63.md) - [Розбір коду](CodeWalkthrough/Question63.md)
-64 - [Підказка](Hints/Hint64.md) - [Розбір коду](CodeWalkthrough/Question64.md)
-65 - [Підказка](Hints/Hint65.md) - [Розбір коду](CodeWalkthrough/Question65.md)
-66 - [Підказка](Hints/Hint66.md) - [Розбір коду](CodeWalkthrough/Question66.md)
-67 - [Підказка](Hints/Hint67.md) - [Розбір коду](CodeWalkthrough/Question67.md)
-68 - [Підказка](Hints/Hint68.md) - [Розбір коду](CodeWalkthrough/Question68.md)
-69 - [Підказка](Hints/Hint69.md) - [Розбір коду](CodeWalkthrough/Question69.md)
-70 - [Підказка](Hints/Hint70.md) - [Розбір коду](CodeWalkthrough/Question70.md)
-71 - [Підказка](Hints/Hint71.md) - [Розбір коду](CodeWalkthrough/Question71.md)
-72 - [Підказка](Hints/Hint72.md) - [Розбір коду](CodeWalkthrough/Question72.md)
-73 - [Підказка](Hints/Hint73.md) - [Розбір коду](CodeWalkthrough/Question73.md)
-74 - [Підказка](Hints/Hint74.md) - [Розбір коду](CodeWalkthrough/Question74.md)
-75 - [Підказка](Hints/Hint75.md) - [Розбір коду](CodeWalkthrough/Question75.md)
-76 - [Підказка](Hints/Hint76.md) - [Розбір коду](CodeWalkthrough/Question76.md)
-77 - [Підказка](Hints/Hint77.md) - [Розбір коду](CodeWalkthrough/Question77.md)
-78 - [Підказка](Hints/Hint78.md) - [Розбір коду](CodeWalkthrough/Question78.md)
-79 - [Підказка](Hints/Hint79.md) - [Розбір коду](CodeWalkthrough/Question79.md)
-80 - [Підказка](Hints/Hint80.md) - [Розбір коду](CodeWalkthrough/Question80.md)
-81 - [Підказка](Hints/Hint81.md) - [Розбір коду](CodeWalkthrough/Question81.md)
-82 - [Підказка](Hints/Hint82.md) - [Розбір коду](CodeWalkthrough/Question82.md)
-83 - [Підказка](Hints/Hint83.md) - [Розбір коду](CodeWalkthrough/Question83.md)
-84 - [Підказка](Hints/Hint84.md) - [Розбір коду](CodeWalkthrough/Question84.md)
-85 - [Підказка](Hints/Hint85.md) - [Розбір коду](CodeWalkthrough/Question85.md)
-86 - [Підказка](Hints/Hint86.md) - [Розбір коду](CodeWalkthrough/Question86.md)
-87 - [Підказка](Hints/Hint87.md) - [Розбір коду](CodeWalkthrough/Question87.md)
-88 - [Підказка](Hints/Hint88.md) - [Розбір коду](CodeWalkthrough/Question88.md)
-89 - [Підказка](Hints/Hint89.md) - [Розбір коду](CodeWalkthrough/Question89.md)
-90 - [Підказка](Hints/Hint90.md) - [Розбір коду](CodeWalkthrough/Question90.md)
-91 - [Підказка](Hints/Hint91.md) - [Розбір коду](CodeWalkthrough/Question91.md)
-92 - [Підказка](Hints/Hint92.md) - [Розбір коду](CodeWalkthrough/Question92.md)
-93 - [Підказка](Hints/Hint93.md) - [Розбір коду](CodeWalkthrough/Question93.md)
-94 - [Підказка](Hints/Hint94.md) - [Розбір коду](CodeWalkthrough/Question94.md)
-95 - [Підказка](Hints/Hint95.md) - [Розбір коду](CodeWalkthrough/Question95.md)
-96 - [Підказка](Hints/Hint96.md) - [Розбір коду](CodeWalkthrough/Question96.md)
-97 - [Підказка](Hints/Hint97.md) - [Розбір коду](CodeWalkthrough/Question97.md)
-98 - [Підказка](Hints/Hint98.md) - [Розбір коду](CodeWalkthrough/Question98.md)
-99 - [Підказка](Hints/Hint99.md) - [Розбір коду](CodeWalkthrough/Question99.md)
-100 - [Підказка](Hints/Hint100.md) - [Розбір коду](CodeWalkthrough/Question100.md)
-101 - [Підказка](Hints/Hint101.md) - [Розбір коду](CodeWalkthrough/Question101.md)
-102 - [Підказка](Hints/Hint102.md) - [Розбір коду](CodeWalkthrough/Question102.md)
-103 - [Підказка](Hints/Hint103.md) - [Розбір коду](CodeWalkthrough/Question103.md)
-104 - [Підказка](Hints/Hint104.md) - [Розбір коду](CodeWalkthrough/Question104.md)
-105 - [Підказка](Hints/Hint105.md) - [Розбір коду](CodeWalkthrough/Question105.md)
-106 - [Підказка](Hints/Hint106.md) - [Розбір коду](CodeWalkthrough/Question106.md)
-107 - [Підказка](Hints/Hint107.md) - [Розбір коду](CodeWalkthrough/Question107.md)
-108 - [Підказка](Hints/Hint108.md) - [Розбір коду](CodeWalkthrough/Question108.md)
-109 - [Підказка](Hints/Hint109.md) - [Розбір коду](CodeWalkthrough/Question109.md)
-110 - [Підказка](Hints/Hint110.md) - [Розбір коду](CodeWalkthrough/Question110.md)
-111 - [Підказка](Hints/Hint111.md) - [Розбір коду](CodeWalkthrough/Question111.md)
-112 - [Підказка](Hints/Hint112.md) - [Розбір коду](CodeWalkthrough/Question112.md)
-113 - [Підказка](Hints/Hint113.md) - [Розбір коду](CodeWalkthrough/Question113.md)
-114 - [Підказка](Hints/Hint114.md) - [Розбір коду](CodeWalkthrough/Question114.md)
-115 - [Підказка](Hints/Hint115.md) - [Розбір коду](CodeWalkthrough/Question115.md)
-116 - [Підказка](Hints/Hint116.md) - [Розбір коду](CodeWalkthrough/Question116.md)
-117 - [Підказка](Hints/Hint117.md) - [Розбір коду](CodeWalkthrough/Question117.md)
-118 - [Підказка](Hints/Hint118.md) - [Розбір коду](CodeWalkthrough/Question118.md)
-119 - [Підказка](Hints/Hint119.md) - [Розбір коду](CodeWalkthrough/Question119.md)
-120 - [Підказка](Hints/Hint120.md) - [Розбір коду](CodeWalkthrough/Question120.md)
-121 - [Підказка](Hints/Hint121.md) - [Розбір коду](CodeWalkthrough/Question121.md)
-122 - [Підказка](Hints/Hint122.md) - [Розбір коду](CodeWalkthrough/Question122.md)
-123 - [Підказка](Hints/Hint123.md) - [Розбір коду](CodeWalkthrough/Question123.md)
-124 - [Підказка](Hints/Hint124.md) - [Розбір коду](CodeWalkthrough/Question124.md)
-125 - [Підказка](Hints/Hint125.md) - [Розбір коду](CodeWalkthrough/Question125.md)
-126 - [Підказка](Hints/Hint126.md) - [Розбір коду](CodeWalkthrough/Question126.md)
-127 - [Підказка](Hints/Hint127.md) - [Розбір коду](CodeWalkthrough/Question127.md)
-128 - [Підказка](Hints/Hint128.md) - [Розбір коду](CodeWalkthrough/Question128.md)
-129 - [Підказка](Hints/Hint129.md) - [Розбір коду](CodeWalkthrough/Question129.md)
-130 - [Підказка](Hints/Hint130.md) - [Розбір коду](CodeWalkthrough/Question130.md)
-131 - [Підказка](Hints/Hint131.md) - [Розбір коду](CodeWalkthrough/Question131.md)
-132 - [Підказка](Hints/Hint132.md) - [Розбір коду](CodeWalkthrough/Question132.md)
-133 - [Підказка](Hints/Hint133.md) - [Розбір коду](CodeWalkthrough/Question133.md)
-134 - [Підказка](Hints/Hint134.md) - [Розбір коду](CodeWalkthrough/Question134.md)
-135 - [Підказка](Hints/Hint135.md) - [Розбір коду](CodeWalkthrough/Question135.md)
-136 - [Підказка](Hints/Hint136.md) - [Розбір коду](CodeWalkthrough/Question136.md)
-137 - [Підказка](Hints/Hint137.md) - [Розбір коду](CodeWalkthrough/Question137.md)
-138 - [Підказка](Hints/Hint138.md) - [Розбір коду](CodeWalkthrough/Question138.md)
-139 - [Підказка](Hints/Hint139.md) - [Розбір коду](CodeWalkthrough/Question139.md)
-140 - [Підказка](Hints/Hint140.md) - [Розбір коду](CodeWalkthrough/Question140.md)
-141 - [Підказка](Hints/Hint141.md) - [Розбір коду](CodeWalkthrough/Question141.md)
-142 - [Підказка](Hints/Hint142.md) - [Розбір коду](CodeWalkthrough/Question142.md)
-143 - [Підказка](Hints/Hint143.md) - [Розбір коду](CodeWalkthrough/Question143.md)
-144 - [Підказка](Hints/Hint144.md) - [Розбір коду](CodeWalkthrough/Question144.md)
-145 - [Підказка](Hints/Hint145.md) - [Розбір коду](CodeWalkthrough/Question145.md)
-146 - [Підказка](Hints/Hint146.md) - [Розбір коду](CodeWalkthrough/Question146.md)
-147 - [Підказка](Hints/Hint147.md) - [Розбір коду](CodeWalkthrough/Question147.md)
-148 - [Підказка](Hints/Hint148.md) - [Розбір коду](CodeWalkthrough/Question148.md)
-149 - [Підказка](Hints/Hint149.md) - [Розбір коду](CodeWalkthrough/Question149.md)
-150 - [Підказка](Hints/Hint150.md) - [Розбір коду](CodeWalkthrough/Question150.md)
-151 - [Підказка](Hints/Hint151.md) - [Розбір коду](CodeWalkthrough/Question151.md)
-152 - [Підказка](Hints/Hint152.md) - [Розбір коду](CodeWalkthrough/Question152.md)
-153 - [Підказка](Hints/Hint153.md) - [Розбір коду](CodeWalkthrough/Question153.md)
-154 - [Підказка](Hints/Hint154.md) - [Розбір коду](CodeWalkthrough/Question154.md)
-155 - [Підказка](Hints/Hint155.md) - [Розбір коду](CodeWalkthrough/Question155.md)
+| # | # | # |
+|:---:|:---:|:---:|
+| **1**<br>[Підказка](Hints/Hint1.md) - [Розбір коду](CodeWalkthrough/Question1.md) | **2**<br>[Підказка](Hints/Hint2.md) - [Розбір коду](CodeWalkthrough/Question2.md) | **3**<br>[Підказка](Hints/Hint3.md) - [Розбір коду](CodeWalkthrough/Question3.md) |
+| **4**<br>[Підказка](Hints/Hint4.md) - [Розбір коду](CodeWalkthrough/Question4.md) | **5**<br>[Підказка](Hints/Hint5.md) - [Розбір коду](CodeWalkthrough/Question5.md) | **6**<br>[Підказка](Hints/Hint6.md) - [Розбір коду](CodeWalkthrough/Question6.md) |
+| **7**<br>[Підказка](Hints/Hint7.md) - [Розбір коду](CodeWalkthrough/Question7.md) | **8**<br>[Підказка](Hints/Hint8.md) - [Розбір коду](CodeWalkthrough/Question8.md) | **9**<br>[Підказка](Hints/Hint9.md) - [Розбір коду](CodeWalkthrough/Question9.md) |
+| **10**<br>[Підказка](Hints/Hint10.md) - [Розбір коду](CodeWalkthrough/Question10.md) | **11**<br>[Підказка](Hints/Hint11.md) - [Розбір коду](CodeWalkthrough/Question11.md) | **12**<br>[Підказка](Hints/Hint12.md) - [Розбір коду](CodeWalkthrough/Question12.md) |
+| **13**<br>[Підказка](Hints/Hint13.md) - [Розбір коду](CodeWalkthrough/Question13.md) | **14**<br>[Підказка](Hints/Hint14.md) - [Розбір коду](CodeWalkthrough/Question14.md) | **15**<br>[Підказка](Hints/Hint15.md) - [Розбір коду](CodeWalkthrough/Question15.md) |
+| **16**<br>[Підказка](Hints/Hint16.md) - [Розбір коду](CodeWalkthrough/Question16.md) | **17**<br>[Підказка](Hints/Hint17.md) - [Розбір коду](CodeWalkthrough/Question17.md) | **18**<br>[Підказка](Hints/Hint18.md) - [Розбір коду](CodeWalkthrough/Question18.md) |
+| **19**<br>[Підказка](Hints/Hint19.md) - [Розбір коду](CodeWalkthrough/Question19.md) | **20**<br>[Підказка](Hints/Hint20.md) - [Розбір коду](CodeWalkthrough/Question20.md) | **21**<br>[Підказка](Hints/Hint21.md) - [Розбір коду](CodeWalkthrough/Question21.md) |
+| **22**<br>[Підказка](Hints/Hint22.md) - [Розбір коду](CodeWalkthrough/Question22.md) | **23**<br>[Підказка](Hints/Hint23.md) - [Розбір коду](CodeWalkthrough/Question23.md) | **24**<br>[Підказка](Hints/Hint24.md) - [Розбір коду](CodeWalkthrough/Question24.md) |
+| **25**<br>[Підказка](Hints/Hint25.md) - [Розбір коду](CodeWalkthrough/Question25.md) | **26**<br>[Підказка](Hints/Hint26.md) - [Розбір коду](CodeWalkthrough/Question26.md) | **27**<br>[Підказка](Hints/Hint27.md) - [Розбір коду](CodeWalkthrough/Question27.md) |
+| **28**<br>[Підказка](Hints/Hint28.md) - [Розбір коду](CodeWalkthrough/Question28.md) | **29**<br>[Підказка](Hints/Hint29.md) - [Розбір коду](CodeWalkthrough/Question29.md) | **30**<br>[Підказка](Hints/Hint30.md) - [Розбір коду](CodeWalkthrough/Question30.md) |
+| **31**<br>[Підказка](Hints/Hint31.md) - [Розбір коду](CodeWalkthrough/Question31.md) | **32**<br>[Підказка](Hints/Hint32.md) - [Розбір коду](CodeWalkthrough/Question32.md) | **33**<br>[Підказка](Hints/Hint33.md) - [Розбір коду](CodeWalkthrough/Question33.md) |
+| **34**<br>[Підказка](Hints/Hint34.md) - [Розбір коду](CodeWalkthrough/Question34.md) | **35**<br>[Підказка](Hints/Hint35.md) - [Розбір коду](CodeWalkthrough/Question35.md) | **36**<br>[Підказка](Hints/Hint36.md) - [Розбір коду](CodeWalkthrough/Question36.md) |
+| **37**<br>[Підказка](Hints/Hint37.md) - [Розбір коду](CodeWalkthrough/Question37.md) | **38**<br>[Підказка](Hints/Hint38.md) - [Розбір коду](CodeWalkthrough/Question38.md) | **39**<br>[Підказка](Hints/Hint39.md) - [Розбір коду](CodeWalkthrough/Question39.md) |
+| **40**<br>[Підказка](Hints/Hint40.md) - [Розбір коду](CodeWalkthrough/Question40.md) | **41**<br>[Підказка](Hints/Hint41.md) - [Розбір коду](CodeWalkthrough/Question41.md) | **42**<br>[Підказка](Hints/Hint42.md) - [Розбір коду](CodeWalkthrough/Question42.md) |
+| **43**<br>[Підказка](Hints/Hint43.md) - [Розбір коду](CodeWalkthrough/Question43.md) | **44**<br>[Підказка](Hints/Hint44.md) - [Розбір коду](CodeWalkthrough/Question44.md) | **45**<br>[Підказка](Hints/Hint45.md) - [Розбір коду](CodeWalkthrough/Question45.md) |
+| **46**<br>[Підказка](Hints/Hint46.md) - [Розбір коду](CodeWalkthrough/Question46.md) | **47**<br>[Підказка](Hints/Hint47.md) - [Розбір коду](CodeWalkthrough/Question47.md) | **48**<br>[Підказка](Hints/Hint48.md) - [Розбір коду](CodeWalkthrough/Question48.md) |
+| **49**<br>[Підказка](Hints/Hint49.md) - [Розбір коду](CodeWalkthrough/Question49.md) | **50**<br>[Підказка](Hints/Hint50.md) - [Розбір коду](CodeWalkthrough/Question50.md) | **51**<br>[Підказка](Hints/Hint51.md) - [Розбір коду](CodeWalkthrough/Question51.md) |
+| **52**<br>[Підказка](Hints/Hint52.md) - [Розбір коду](CodeWalkthrough/Question52.md) | **53**<br>[Підказка](Hints/Hint53.md) - [Розбір коду](CodeWalkthrough/Question53.md) | **54**<br>[Підказка](Hints/Hint54.md) - [Розбір коду](CodeWalkthrough/Question54.md) |
+| **55**<br>[Підказка](Hints/Hint55.md) - [Розбір коду](CodeWalkthrough/Question55.md) | **56**<br>[Підказка](Hints/Hint56.md) - [Розбір коду](CodeWalkthrough/Question56.md) | **57**<br>[Підказка](Hints/Hint57.md) - [Розбір коду](CodeWalkthrough/Question57.md) |
+| **58**<br>[Підказка](Hints/Hint58.md) - [Розбір коду](CodeWalkthrough/Question58.md) | **59**<br>[Підказка](Hints/Hint59.md) - [Розбір коду](CodeWalkthrough/Question59.md) | **60**<br>[Підказка](Hints/Hint60.md) - [Розбір коду](CodeWalkthrough/Question60.md) |
+| **61**<br>[Підказка](Hints/Hint61.md) - [Розбір коду](CodeWalkthrough/Question61.md) | **62**<br>[Підказка](Hints/Hint62.md) - [Розбір коду](CodeWalkthrough/Question62.md) | **63**<br>[Підказка](Hints/Hint63.md) - [Розбір коду](CodeWalkthrough/Question63.md) |
+| **64**<br>[Підказка](Hints/Hint64.md) - [Розбір коду](CodeWalkthrough/Question64.md) | **65**<br>[Підказка](Hints/Hint65.md) - [Розбір коду](CodeWalkthrough/Question65.md) | **66**<br>[Підказка](Hints/Hint66.md) - [Розбір коду](CodeWalkthrough/Question66.md) |
+| **67**<br>[Підказка](Hints/Hint67.md) - [Розбір коду](CodeWalkthrough/Question67.md) | **68**<br>[Підказка](Hints/Hint68.md) - [Розбір коду](CodeWalkthrough/Question68.md) | **69**<br>[Підказка](Hints/Hint69.md) - [Розбір коду](CodeWalkthrough/Question69.md) |
+| **70**<br>[Підказка](Hints/Hint70.md) - [Розбір коду](CodeWalkthrough/Question70.md) | **71**<br>[Підказка](Hints/Hint71.md) - [Розбір коду](CodeWalkthrough/Question71.md) | **72**<br>[Підказка](Hints/Hint72.md) - [Розбір коду](CodeWalkthrough/Question72.md) |
+| **73**<br>[Підказка](Hints/Hint73.md) - [Розбір коду](CodeWalkthrough/Question73.md) | **74**<br>[Підказка](Hints/Hint74.md) - [Розбір коду](CodeWalkthrough/Question74.md) | **75**<br>[Підказка](Hints/Hint75.md) - [Розбір коду](CodeWalkthrough/Question75.md) |
+| **76**<br>[Підказка](Hints/Hint76.md) - [Розбір коду](CodeWalkthrough/Question76.md) | **77**<br>[Підказка](Hints/Hint77.md) - [Розбір коду](CodeWalkthrough/Question77.md) | **78**<br>[Підказка](Hints/Hint78.md) - [Розбір коду](CodeWalkthrough/Question78.md) |
+| **79**<br>[Підказка](Hints/Hint79.md) - [Розбір коду](CodeWalkthrough/Question79.md) | **80**<br>[Підказка](Hints/Hint80.md) - [Розбір коду](CodeWalkthrough/Question80.md) | **81**<br>[Підказка](Hints/Hint81.md) - [Розбір коду](CodeWalkthrough/Question81.md) |
+| **82**<br>[Підказка](Hints/Hint82.md) - [Розбір коду](CodeWalkthrough/Question82.md) | **83**<br>[Підказка](Hints/Hint83.md) - [Розбір коду](CodeWalkthrough/Question83.md) | **84**<br>[Підказка](Hints/Hint84.md) - [Розбір коду](CodeWalkthrough/Question84.md) |
+| **85**<br>[Підказка](Hints/Hint85.md) - [Розбір коду](CodeWalkthrough/Question85.md) | **86**<br>[Підказка](Hints/Hint86.md) - [Розбір коду](CodeWalkthrough/Question86.md) | **87**<br>[Підказка](Hints/Hint87.md) - [Розбір коду](CodeWalkthrough/Question87.md) |
+| **88**<br>[Підказка](Hints/Hint88.md) - [Розбір коду](CodeWalkthrough/Question88.md) | **89**<br>[Підказка](Hints/Hint89.md) - [Розбір коду](CodeWalkthrough/Question89.md) | **90**<br>[Підказка](Hints/Hint90.md) - [Розбір коду](CodeWalkthrough/Question90.md) |
+| **91**<br>[Підказка](Hints/Hint91.md) - [Розбір коду](CodeWalkthrough/Question91.md) | **92**<br>[Підказка](Hints/Hint92.md) - [Розбір коду](CodeWalkthrough/Question92.md) | **93**<br>[Підказка](Hints/Hint93.md) - [Розбір коду](CodeWalkthrough/Question93.md) |
+| **94**<br>[Підказка](Hints/Hint94.md) - [Розбір коду](CodeWalkthrough/Question94.md) | **95**<br>[Підказка](Hints/Hint95.md) - [Розбір коду](CodeWalkthrough/Question95.md) | **96**<br>[Підказка](Hints/Hint96.md) - [Розбір коду](CodeWalkthrough/Question96.md) |
+| **97**<br>[Підказка](Hints/Hint97.md) - [Розбір коду](CodeWalkthrough/Question97.md) | **98**<br>[Підказка](Hints/Hint98.md) - [Розбір коду](CodeWalkthrough/Question98.md) | **99**<br>[Підказка](Hints/Hint99.md) - [Розбір коду](CodeWalkthrough/Question99.md) |
+| **100**<br>[Підказка](Hints/Hint100.md) - [Розбір коду](CodeWalkthrough/Question100.md) | **101**<br>[Підказка](Hints/Hint101.md) - [Розбір коду](CodeWalkthrough/Question101.md) | **102**<br>[Підказка](Hints/Hint102.md) - [Розбір коду](CodeWalkthrough/Question102.md) |
+| **103**<br>[Підказка](Hints/Hint103.md) - [Розбір коду](CodeWalkthrough/Question103.md) | **104**<br>[Підказка](Hints/Hint104.md) - [Розбір коду](CodeWalkthrough/Question104.md) | **105**<br>[Підказка](Hints/Hint105.md) - [Розбір коду](CodeWalkthrough/Question105.md) |
+| **106**<br>[Підказка](Hints/Hint106.md) - [Розбір коду](CodeWalkthrough/Question106.md) | **107**<br>[Підказка](Hints/Hint107.md) - [Розбір коду](CodeWalkthrough/Question107.md) | **108**<br>[Підказка](Hints/Hint108.md) - [Розбір коду](CodeWalkthrough/Question108.md) |
+| **109**<br>[Підказка](Hints/Hint109.md) - [Розбір коду](CodeWalkthrough/Question109.md) | **110**<br>[Підказка](Hints/Hint110.md) - [Розбір коду](CodeWalkthrough/Question110.md) | **111**<br>[Підказка](Hints/Hint111.md) - [Розбір коду](CodeWalkthrough/Question111.md) |
+| **112**<br>[Підказка](Hints/Hint112.md) - [Розбір коду](CodeWalkthrough/Question112.md) | **113**<br>[Підказка](Hints/Hint113.md) - [Розбір коду](CodeWalkthrough/Question113.md) | **114**<br>[Підказка](Hints/Hint114.md) - [Розбір коду](CodeWalkthrough/Question114.md) |
+| **115**<br>[Підказка](Hints/Hint115.md) - [Розбір коду](CodeWalkthrough/Question115.md) | **116**<br>[Підказка](Hints/Hint116.md) - [Розбір коду](CodeWalkthrough/Question116.md) | **117**<br>[Підказка](Hints/Hint117.md) - [Розбір коду](CodeWalkthrough/Question117.md) |
+| **118**<br>[Підказка](Hints/Hint118.md) - [Розбір коду](CodeWalkthrough/Question118.md) | **119**<br>[Підказка](Hints/Hint119.md) - [Розбір коду](CodeWalkthrough/Question119.md) | **120**<br>[Підказка](Hints/Hint120.md) - [Розбір коду](CodeWalkthrough/Question120.md) |
+| **121**<br>[Підказка](Hints/Hint121.md) - [Розбір коду](CodeWalkthrough/Question121.md) | **122**<br>[Підказка](Hints/Hint122.md) - [Розбір коду](CodeWalkthrough/Question122.md) | **123**<br>[Підказка](Hints/Hint123.md) - [Розбір коду](CodeWalkthrough/Question123.md) |
+| **124**<br>[Підказка](Hints/Hint124.md) - [Розбір коду](CodeWalkthrough/Question124.md) | **125**<br>[Підказка](Hints/Hint125.md) - [Розбір коду](CodeWalkthrough/Question125.md) | **126**<br>[Підказка](Hints/Hint126.md) - [Розбір коду](CodeWalkthrough/Question126.md) |
+| **127**<br>[Підказка](Hints/Hint127.md) - [Розбір коду](CodeWalkthrough/Question127.md) | **128**<br>[Підказка](Hints/Hint128.md) - [Розбір коду](CodeWalkthrough/Question128.md) | **129**<br>[Підказка](Hints/Hint129.md) - [Розбір коду](CodeWalkthrough/Question129.md) |
+| **130**<br>[Підказка](Hints/Hint130.md) - [Розбір коду](CodeWalkthrough/Question130.md) | **131**<br>[Підказка](Hints/Hint131.md) - [Розбір коду](CodeWalkthrough/Question131.md) | **132**<br>[Підказка](Hints/Hint132.md) - [Розбір коду](CodeWalkthrough/Question132.md) |
+| **133**<br>[Підказка](Hints/Hint133.md) - [Розбір коду](CodeWalkthrough/Question133.md) | **134**<br>[Підказка](Hints/Hint134.md) - [Розбір коду](CodeWalkthrough/Question134.md) | **135**<br>[Підказка](Hints/Hint135.md) - [Розбір коду](CodeWalkthrough/Question135.md) |
+| **136**<br>[Підказка](Hints/Hint136.md) - [Розбір коду](CodeWalkthrough/Question136.md) | **137**<br>[Підказка](Hints/Hint137.md) - [Розбір коду](CodeWalkthrough/Question137.md) | **138**<br>[Підказка](Hints/Hint138.md) - [Розбір коду](CodeWalkthrough/Question138.md) |
+| **139**<br>[Підказка](Hints/Hint139.md) - [Розбір коду](CodeWalkthrough/Question139.md) | **140**<br>[Підказка](Hints/Hint140.md) - [Розбір коду](CodeWalkthrough/Question140.md) | **141**<br>[Підказка](Hints/Hint141.md) - [Розбір коду](CodeWalkthrough/Question141.md) |
+| **142**<br>[Підказка](Hints/Hint142.md) - [Розбір коду](CodeWalkthrough/Question142.md) | **143**<br>[Підказка](Hints/Hint143.md) - [Розбір коду](CodeWalkthrough/Question143.md) | **144**<br>[Підказка](Hints/Hint144.md) - [Розбір коду](CodeWalkthrough/Question144.md) |
+| **145**<br>[Підказка](Hints/Hint145.md) - [Розбір коду](CodeWalkthrough/Question145.md) | **146**<br>[Підказка](Hints/Hint146.md) - [Розбір коду](CodeWalkthrough/Question146.md) | **147**<br>[Підказка](Hints/Hint147.md) - [Розбір коду](CodeWalkthrough/Question147.md) |
+| **148**<br>[Підказка](Hints/Hint148.md) - [Розбір коду](CodeWalkthrough/Question148.md) | **149**<br>[Підказка](Hints/Hint149.md) - [Розбір коду](CodeWalkthrough/Question149.md) | **150**<br>[Підказка](Hints/Hint150.md) - [Розбір коду](CodeWalkthrough/Question150.md) |
+| **151**<br>[Підказка](Hints/Hint151.md) - [Розбір коду](CodeWalkthrough/Question151.md) | **152**<br>[Підказка](Hints/Hint152.md) - [Розбір коду](CodeWalkthrough/Question152.md) | **153**<br>[Підказка](Hints/Hint153.md) - [Розбір коду](CodeWalkthrough/Question153.md) |
+| **154**<br>[Підказка](Hints/Hint154.md) - [Розбір коду](CodeWalkthrough/Question154.md) | **155**<br>[Підказка](Hints/Hint155.md) - [Розбір коду](CodeWalkthrough/Question155.md) |  |
